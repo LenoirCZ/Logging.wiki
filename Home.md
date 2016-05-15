@@ -1,5 +1,5 @@
 
-## Logging is a cool library that let you customize your logging
+### **Logging is a cool library that let you customize your logging**
 
 ### Log type
 
@@ -36,7 +36,7 @@ With or without new line
 * NORMAL
 * CLEAR
 
-## As simple as counting 2 + 2
+### As simple as counting 2 + 2
 
     Logging logging = new Logging(Logging.class);
 
