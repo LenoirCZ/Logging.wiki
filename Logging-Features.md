@@ -57,5 +57,3 @@ With or without new line
 ## And the result will be:
 
 ![Logging sample](https://github.com/LenoirCZ/Logging/blob/master/logging_sample.png)
-
-## Nice!
